@@ -1,0 +1,27 @@
+# CMake builds
+/build/
+/build-*/
+/cmake-build-*/
+/CMakeFiles/
+/CMakeCache.txt
+/cmake_install.cmake
+/Makefile
+/compile_commands.json
+
+# Compiled files and debug symbols
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.dSYM/
+/image_processor
+/main
+
+# Local editor settings and macOS metadata
+/.vscode/
+/.idea/
+.DS_Store
+._*
